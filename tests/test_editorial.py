@@ -63,6 +63,7 @@ class EventDedupTests(unittest.TestCase):
         from types import SimpleNamespace
         original = SimpleNamespace(
             topic="Законы и правила",
+            summary="",
             title="ГД приняла в I чтении законопроект о правовом статусе централизованной системы-112")
         reprint = article("Госдума одобрила проект о правовом статусе системы-112", "РИА Новости")
         self.assertEqual(select_balanced([reprint], 28, set(), recent_events=[original]), [])
